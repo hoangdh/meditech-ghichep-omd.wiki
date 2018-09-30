@@ -34,4 +34,9 @@ omd restart
 omd status
 ```
 
+### Install dependencies pakages on Docker nodes
 
+```
+pip install pprint
+pip install docker
+```
