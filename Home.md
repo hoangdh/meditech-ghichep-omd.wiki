@@ -13,9 +13,11 @@ Download and install check_mk's package
 $ wget -O docker-1.2.4.mkp https://mathias-kettner.com/check_mk-exchange-download.php?file=docker-1.2.4.mkp
 $ check_mk -P install docker-1.2.4.mkp
 ```
-Copy file ` /omd/sites/gltec/local/share/check_mk/agents/plugins/check_docker` into Docker node (`/usr/lib/check_mk_agent/plugins` and set execute permisson.
+Copy file `/omd/sites/gltec/local/share/check_mk/agents/plugins/check_docker` into Docker node `/usr/lib/check_mk_agent/plugins` and set execute permisson.
 
-### Set services check timeout (` vi ~/etc/nagios/nagios.d/tuning.cfg`)
+### Set services check timeout 
+
+(`vi ~/etc/nagios/nagios.d/tuning.cfg`)
 
 ```
 ...
